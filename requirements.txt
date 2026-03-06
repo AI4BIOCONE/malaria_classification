@@ -1,0 +1,14 @@
+datasets
+evaluate
+grad_cam
+matplotlib
+numpy
+scikit_learn
+torch
+torchvision
+transformers[torch]==4.56
+MLstatkit
+statsmodels
+torchmetrics
+
+#pip install transformers[torch]
